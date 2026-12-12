@@ -1,3 +1,4 @@
+# Beach Bar - TryHackMe Writeup
 ## 📋 Информация о машине
 - **Название:** Beach Bar
 - **Платформа:** TryHackMe
